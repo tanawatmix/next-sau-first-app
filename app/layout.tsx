@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import NavBarMain from "@/components/NavBarMain";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,7 +28,18 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <NavBarMain/>
+        <h1 className="text-center text-4xl my-2 text-pink-600">
+        SOUTHEAST ASIA UNIVERSITY
+        </h1>
+        <hr />
         {children}
+        <hr />
+        <h3 className="text-center text-xl font-bold my-2 text-black">
+          Created by DTI-SAU Team
+          <br />
+          Copyright © 2025 SOUTHEAST ASIA UNIVERSITY
+        </h3>
       </body>
     </html>
   );
